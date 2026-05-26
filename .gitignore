@@ -1,0 +1,9 @@
+# Your photos and sorted output stay local, never committed
+camera_roll/
+sorted_photos/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
